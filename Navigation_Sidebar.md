@@ -1,4 +1,4 @@
-1. About IMP
+1. [About IMP](https://github.com/johnschroeder/team-c-front-end/wiki/About-imp/)
     * What it does
     * How it works
 2. Learning Imp
