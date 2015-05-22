@@ -16,5 +16,6 @@
         + Enter documentation stuff here
     * [Editing the Wiki](https://github.com/johnschroeder/team-c-front-end/wiki/Editing)
         + [Adding Pages](https://github.com/johnschroeder/team-c-front-end/wiki/Adding-Pages)
+            - [Example Page](https://github.com/johnschroeder/team-c-front-end/wiki/Example-Page)
         + [Editing Pages](https://github.com/johnschroeder/team-c-front-end/wiki/Editing-Pages)
         + [Deleting Pages](https://github.com/johnschroeder/team-c-front-end/wiki/Deleting-Pages)
