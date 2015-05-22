@@ -9,9 +9,10 @@
     * Setup
         + Front-End
         + Back-End
-        + MySql Server
+        + mySQL Server
         + IDEA
     * Documentation
+        + Git Work flow
         + Enter documentation stuff here
     * Editing the Wiki
         + Adding Pages
