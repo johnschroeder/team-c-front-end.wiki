@@ -1,1 +1,1 @@
-# IT'S THE FROST, SOMETIMES IT MAKES THE BLADE STICK.
+# It's the frost, sometimes it makes the blade stick.
