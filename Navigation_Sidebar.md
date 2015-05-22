@@ -5,7 +5,7 @@
     * [Entering a Job](https://github.com/johnschroeder/team-c-front-end/wiki/Entering-A-Job)
     * [Viewing Current Inventory](https://github.com/johnschroeder/team-c-front-end/wiki/Viewing-Current-Inventory)
     * Other...Stuff
-3. Developers
+3. [Developers](https://github.com/johnschroeder/team-c-front-end/wiki/Developers)
     * Setup
         + Front-End
         + Back-End
