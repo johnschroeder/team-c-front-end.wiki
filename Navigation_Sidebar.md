@@ -6,8 +6,8 @@
     * [Viewing Current Inventory](https://github.com/johnschroeder/team-c-front-end/wiki/Viewing-Current-Inventory)
     * Other...Stuff
 3. [Developers](https://github.com/johnschroeder/team-c-front-end/wiki/Developers)
-    * Setup
-        + Front-End
+    * [Setup](https://github.com/johnschroeder/team-c-front-end/wiki/Setup)
+        + [Front-End](https://github.com/johnschroeder/team-c-front-end/wiki/Front-End)
         + Back-End
         + mySQL Server
         + IDEA
