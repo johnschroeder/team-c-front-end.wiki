@@ -11,7 +11,7 @@
         + [Back-End](https://github.com/johnschroeder/team-c-front-end/wiki/Back-End)
         + [mySQL](https://github.com/johnschroeder/team-c-front-end/wiki/mysql)
         + [Intellij](https://github.com/johnschroeder/team-c-front-end/wiki/Intellij)
-    * [Documentation](https://github.com/johnschroeder/team-c-front-end/wiki/Documentation]
+    * [Documentation](https://github.com/johnschroeder/team-c-front-end/wiki/Documentation)
         + [Git Work flow](https://github.com/johnschroeder/team-c-front-end/wiki/Git-Workflow)
         + Enter documentation stuff here
     * [Editing the Wiki](https://github.com/johnschroeder/team-c-front-end/wiki/Editing)
