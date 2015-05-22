@@ -8,13 +8,13 @@
 3. [Developers](https://github.com/johnschroeder/team-c-front-end/wiki/Developers)
     * [Setup](https://github.com/johnschroeder/team-c-front-end/wiki/Setup)
         + [Front-End](https://github.com/johnschroeder/team-c-front-end/wiki/Front-End)
-        + Back-End
-        + mySQL Server
-        + IDEA
-    * Documentation
-        + Git Work flow
+        + [Back-End](https://github.com/johnschroeder/team-c-front-end/wiki/Back-End)
+        + [mySQL](https://github.com/johnschroeder/team-c-front-end/wiki/mysql)
+        + [Intellij](https://github.com/johnschroeder/team-c-front-end/wiki/Intellij)
+    * [Documentation](https://github.com/johnschroeder/team-c-front-end/wiki/Documentation]
+        + [Git Work flow](https://github.com/johnschroeder/team-c-front-end/wiki/Git-Workflow)
         + Enter documentation stuff here
-    * Editing the Wiki
-        + Adding Pages
-        + Editing Pages
-        + Deleting Pages
+    * [Editing the Wiki](https://github.com/johnschroeder/team-c-front-end/wiki/Editing)
+        + [Adding Pages](https://github.com/johnschroeder/team-c-front-end/wiki/Adding-Pages)
+        + [Editing Pages](https://github.com/johnschroeder/team-c-front-end/wiki/Editing-Pages)
+        + [Deleting Pages](https://github.com/johnschroeder/team-c-front-end/wiki/Deleting-Pages)
