@@ -12,5 +12,8 @@
         + MySql Server
         + IDEA
     * Documentation
-        + Enter documentation stuff here.
- 
+        + Enter documentation stuff here
+    * Editing the Wiki
+        + Adding Pages
+        + Editing Pages
+        + Deleting Pages
