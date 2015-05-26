@@ -18,7 +18,7 @@
         + [Git Work flow](https://github.com/johnschroeder/team-c-front-end/wiki/Git-Workflow)
         + Enter documentation stuff here
     * [Good Practices](https://github.com/johnschroeder/team-c-front-end/wiki/Good-Practices)
-        + [Descriptive Web](https://github.com/johnschroeder/team-c-front-end/wiki/Descriptive-Web)
+        + [Responsive Web](https://github.com/johnschroeder/team-c-front-end/wiki/Responsive-Web)
     * [Editing the Wiki](https://github.com/johnschroeder/team-c-front-end/wiki/Editing)
         + [Adding Pages](https://github.com/johnschroeder/team-c-front-end/wiki/Adding-Pages)
             - [Example Page](https://github.com/johnschroeder/team-c-front-end/wiki/Example-Page)
