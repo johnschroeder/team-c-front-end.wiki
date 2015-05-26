@@ -78,7 +78,6 @@ VALUES (500, 50, "A"),
        
        
        
-##This stored procedure gives all inventory on all products.
 use imp_db;
 DROP PROCEDURE IF EXISTS AllInventory;
 
