@@ -1,0 +1,1 @@
+This section outlines the architecture for IMP.
