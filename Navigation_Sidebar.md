@@ -24,4 +24,4 @@
             - [Example Page](https://github.com/johnschroeder/team-c-front-end/wiki/Example-Page)
         + [Editing Pages](https://github.com/johnschroeder/team-c-front-end/wiki/Editing-Pages)
         + [Deleting Pages](https://github.com/johnschroeder/team-c-front-end/wiki/Deleting-Pages)
-* [Architecture](https://github.com/johnschroeder/team-c-front-end/wiki/Architecture)
+    * [Architecture](https://github.com/johnschroeder/team-c-front-end/wiki/Architecture)
