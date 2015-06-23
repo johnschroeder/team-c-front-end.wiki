@@ -26,3 +26,4 @@
         + [Deleting Pages](https://github.com/johnschroeder/team-c-front-end/wiki/Deleting-Pages)
     * [Architecture](https://github.com/johnschroeder/team-c-front-end/wiki/Architecture)
         + [Basics](https://github.com/johnschroeder/team-c-front-end/wiki/Basics)
+        + [Build Process](https://github.com/johnschroeder/team-c-front-end/wiki/Build-Process)
