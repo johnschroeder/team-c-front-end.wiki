@@ -31,4 +31,11 @@ We run two Cloudformation scripts, one to host the actual sites, one to host the
 
 We also employ <a href="https://github.com/gliderlabs/logspout">logspout</a> in order to export all of the Sites server logs to our <a href="https://papertrailapp.com/groups/1566514/events">Papertrail</a> account.
 
+<a href="#">Persistent Storage</a>:
+<ul>
+<li>MySQL - Text storage</li>
+<li>S3 - File storage</li>
+<li>Redis - Session storage</li>
+</ul>
+
 Recommended next step: <a href="#">Build Process</a>
