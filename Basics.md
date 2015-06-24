@@ -12,17 +12,17 @@ The IMP architecture is built on AWS (Amazon Web Services), which is a collectio
 <li><a href="http://aws.amazon.com/iam/">IAM</a> (Identity and Access Management)</li>
 </ul>
 
-We also use <a href="#">Docker</a> containers in order to deploy our development and production environments
+We also use <a href="https://www.docker.com/">Docker</a> containers in order to deploy our development and production environments
 
 We run two Cloudformation scripts, one to host the actual sites, one to host the services that support those sites. We call these two categories: Sites and Services.
 
-<a href="#">Sites</a> contains:
+<a href="https://github.com/johnschroeder/team-c-front-end/wiki/Sites">Sites</a> contains:
 <ul>
 <li><a href="http://dev.thisisimp.com">dev.thisisimp.com</a> - Used for testing code in a development environment before deploying to prod</li>
 <li><a href="https://www.thisisimp.com">www.thisisimp.com</a> - The production website where users can interact with the tools</li>
 </ul>
 
-<a href="#">Services</a> contains:
+<a href="https://github.com/johnschroeder/team-c-front-end/wiki/Services">Services</a> contains:
 <ul>
 <li><a href="http://docker.thisisimp.com">docker.thisisimp.com</a> - The place where we host our docker containers</li>
 <li><a href="https://npm.thisisimp.com">npm.thisisimp.com</a> - Our private <a href="https://www.npmjs.com/">Node Package Manager</a> registry hosted by <a href="https://github.com/rlidwka/sinopia">Sinopia</a></li>
@@ -31,11 +31,11 @@ We run two Cloudformation scripts, one to host the actual sites, one to host the
 
 We also employ <a href="https://github.com/gliderlabs/logspout">logspout</a> in order to export all of the Sites server logs to our <a href="https://papertrailapp.com/groups/1566514/events">Papertrail</a> account.
 
-<a href="#">Persistent Storage</a>:
+<a href="https://github.com/johnschroeder/team-c-front-end/wiki/Persistent-Storage">Persistent Storage</a>:
 <ul>
 <li>MySQL - Text storage</li>
 <li>S3 - File storage</li>
 <li>Redis - Session storage</li>
 </ul>
 
-Recommended next step: <a href="#">Build Process</a>
+Recommended next step: <a href="https://github.com/johnschroeder/team-c-front-end/wiki/Build-Process">Build Process</a>
