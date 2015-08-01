@@ -5,7 +5,7 @@
 2. [Learning Imp](https://github.com/johnschroeder/team-c-front-end/wiki/Learning-IMP)
     * [Entering a Job](https://github.com/johnschroeder/team-c-front-end/wiki/Entering-A-Job)
     * [Viewing Current Inventory](https://github.com/johnschroeder/team-c-front-end/wiki/Viewing-Current-Inventory)
-* [Product Detail Page] (https://github.com/johnschroeder/team-c-front-end/wiki/Product-Details)
+    * [Product Detail Page] (https://github.com/johnschroeder/team-c-front-end/wiki/Product-Details)
     * Other...Stuff
 3. [Developers](https://github.com/johnschroeder/team-c-front-end/wiki/Developers)
     * [Setup](https://github.com/johnschroeder/team-c-front-end/wiki/Setup)
