@@ -6,3 +6,8 @@ Add and pull will likewise take you to the <these should be hyperlinked> add inv
 # Search for a product by its name
 
 On the left hand side of the page, find the button named "View Inventory". This button will navigate you to the view inventory page. On this page there is an option called "view inventory by" you may select one of three options. Customer, Product, and All. Select Product. To the right there is a search field, enter the name of the product i.e. Business Cards. Suggestions will be shown as you type. You may select any of these options. The product will now appear on the same page. The name of the product is a link. You may click that link to be taken to the product's page or may click add or pull which will take you to the <hyperlink> add inventory page or pull inventory page respectively. 
+
+# Full Inventory List
+
+To view all the products currently in IMP, go to the left hand side of the page, find the button named "View Inventory". This button will navigate you to the view inventory page. On this page there is an option called "view inventory by" you may select one of three options: Customer, Product, and All. Select All.
+This will give you the list of all the products in the system. The title of each product is a link. You may click that link to be taken to the product's page or may click add or pull which will take you to the <hyperlink> add inventory page or pull inventory page respectively. 
