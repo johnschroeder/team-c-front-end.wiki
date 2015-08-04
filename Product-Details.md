@@ -1,4 +1,4 @@
-After navigating to a particular product via IMP (see [Manage Inventory] (https://github.com/johnschroeder/team-c-front-end/wiki/Track-Inventory/)) or using a product's QR code, you will arrive at the Product Details page.
+After navigating to a particular product via IMP (see [Manage Inventory] (https://github.com/johnschroeder/team-c-front-end/wiki/Viewing-Current-Inventory)) or using a product's QR code, you will arrive at the Product Details page.
 
 There are several things you can do on this page, here are a list of options.
 
