@@ -8,3 +8,5 @@ Enter the name of the job and press "ok"
 
 You can then "ship" the cart. Alternatively you can click "unpull" to unpull the cart instead.
 
+If you would like to directly link to this job. You may click "QR Code" and you will receive a direct url (link) and a QR code to scan for navigation to the page.
+
