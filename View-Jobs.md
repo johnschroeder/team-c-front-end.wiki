@@ -1,4 +1,8 @@
+## Background
+
 On the left hand side of the page, find the button named "View Jobs". This button will navigate you to the View Jobs page. 
+
+## Options for this page
 
 On this page you can view any jobs associated with you. In the dropdown named "Select a job to view" select a job.
 
