@@ -1,0 +1,9 @@
+## Background
+On the left hand side of the page, find the button named "New Product". This button will navigate you to the New Product page.
+
+## Adding a product
+
+You can add a product by filling in the product's name, description, then associating it with customer(s). When finished press the "Create" button. 
+
+If you would like to be redirected [Add Inventory](https://github.com/johnschroeder/team-c-front-end/wiki/Add-Inventory) page for the newly created product then mark the "Create a new run of this item when finished" checkbox before pressing create.
+
