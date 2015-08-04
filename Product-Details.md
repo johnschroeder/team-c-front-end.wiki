@@ -3,9 +3,15 @@ After navigating to a particular product via IMP or using a product's QR code, y
 There are several things you can do on this page, here are a list of options.
 
 ## Add Inventory
+The "Add Inventory" button links to the [Add Inventory](https://github.com/johnschroeder/team-c-front-end/wiki/Add-Inventory/)
 ## Pull Inventory
+The "Pull Inventory" button links to the [Pull Inventory]https://github.com/johnschroeder/team-c-front-end/wiki/Pull-Inventory/)
+## View/Edit Product
+The "View/Edit Product" button will take you to the [Edit Product](https://github.com/johnschroeder/team-c-front-end/wiki/Edit-Product/) page.
 ## Delete product
-## Generate QR Code
+The delete product button allow you to delete the given product. WARNING: Currently does not have a confirmation window. This means if you press delete, the product is gone!
+## Show QR Code
+The "Show QR Code" button will take you to a separate page. This page contains two ways of directly linking to the product's page you were just on. A URL for direct linking, and a QR code which when scanned the mobile browser will open the item's page.
 ## Edit the product details
 (name, description, image, and associated businesses for more information see *insert hyperlink here*). 
 
