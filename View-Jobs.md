@@ -11,4 +11,6 @@ You can then "ship" the cart. Alternatively you can click "unpull" to unpull the
 If you would like to directly link to this job. You may click "QR Code" and you will receive a direct url (link) and a QR code to scan for navigation to the page.
 
 
-Finally, you may also click "View/Edit job" button if you wish to change the jobID, the reporter, the person assigned the job, or the date for the job to be deleted.
+You may also click "View/Edit job" button if you wish to change the jobID, the reporter, the person assigned the job, or the date for the job to be deleted.
+
+There is also the option to delete the job, by clicking the "delete" button on the lower right hand side of the page.
