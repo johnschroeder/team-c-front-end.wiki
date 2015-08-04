@@ -1,0 +1,10 @@
+On the left hand side of the page, find the button named "View Jobs". This button will navigate you to the View Jobs page. 
+
+On this page you can view any jobs associated with you. In the dropdown named "Select a job to view" select a job.
+
+When you select a job, you can see the inventory currently pulled for that job.
+When you press the "pull button" you will be asked to confirm you mean to do a pull.
+Enter the name of the job and press "ok"
+
+You can then "ship" the cart. Alternatively you can click "unpull" to unpull the cart instead.
+
