@@ -1,7 +1,7 @@
 # View the products associated with a particular customer
 
 On the left hand side of the page, find the button named "View Inventory". This button will navigate you to the view inventory page. On this page there is an option called "view inventory by" you may select one of three options. Customer, Product, and All. Select Customer. To the right there is a search field, enter the name of the customer. Suggestions will be shown as you type. You may select any of these options. If the option is dark grey, there are no products associated with that user. If the suggestion is light grey, there are products associated with that user. If you select a customer with associated products, their products will now appear on the same page. The name of the product is a link. You may click that link to be taken to the product's page.
-Add and pull will likewise take you to the <these should be hyperlinked> add inventory or pull inventory pages.
+Add and pull will likewise take you to the [add inventory](https://github.com/johnschroeder/team-c-front-end/wiki/Add-Inventory) or [pull inventory](https://github.com/johnschroeder/team-c-front-end/wiki/Pull-Inventory) pages.
 
 # Search for a product by its name
 
