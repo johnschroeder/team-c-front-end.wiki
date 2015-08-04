@@ -5,7 +5,7 @@ There are several things you can do on this page, here are a list of options.
 ## Add Inventory
 The "Add Inventory" button links to the [Add Inventory](https://github.com/johnschroeder/team-c-front-end/wiki/Add-Inventory/)
 ## Pull Inventory
-The "Pull Inventory" button links to the [Pull Inventory]https://github.com/johnschroeder/team-c-front-end/wiki/Pull-Inventory/)
+The "Pull Inventory" button links to the [Pull Inventory](https://github.com/johnschroeder/team-c-front-end/wiki/Pull-Inventory/)
 ## View/Edit Product
 The "View/Edit Product" button will take you to the [Edit Product](https://github.com/johnschroeder/team-c-front-end/wiki/Edit-Product/) page.
 ## Delete product
