@@ -8,6 +8,7 @@
     * [Product Detail Page] (https://github.com/johnschroeder/team-c-front-end/wiki/Product-Details)
     * [View Jobs Page] (https://github.com/johnschroeder/team-c-front-end/wiki/View-Jobs)
     * [Add New Product Page] (https://github.com/johnschroeder/team-c-front-end/wiki/New-Product)
+    * [Administrator - Admin Logs] (https://github.com/johnschroeder/team-c-front-end/wiki/Administrator-Logs)
     * [Administrator - Manage Users] (https://github.com/johnschroeder/team-c-front-end/wiki/Administrator-ManageUsers)
 3. [Developers](https://github.com/johnschroeder/team-c-front-end/wiki/Developers)
     * [Setup](https://github.com/johnschroeder/team-c-front-end/wiki/Setup)
