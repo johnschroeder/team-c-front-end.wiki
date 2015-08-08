@@ -1,1 +1,3 @@
 IMP is the Inventory Management Project created by Portland State University Capstone Team C during the Spring to Summer 2015 Capstone term. This project was designed for [StevensIS](http://stevensis.com/) to manage their warehouse inventory.
+
+It allows for managing of products, jobs, and a full set of permissions. IMP logs all operations. It is designed as a [single page app] (https://en.wikipedia.org/wiki/Single-page_application). 
