@@ -1,2 +1,1 @@
-# You Know Nothing Jon Snow
-## Here is the explanation of what IMP does
+IMP is the Inventory Management Project created by Portland State University Capstone Team C during the Spring to Summer 2015 Capstone term. This project was designed for [StevensIS](http://stevensis.com/) to manage their warehouse inventory.
