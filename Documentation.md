@@ -1,1 +1,1 @@
-# 42
+This documentation brought to you by your friendly neighborhood *copyright*
