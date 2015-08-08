@@ -1,1 +1,1 @@
-This documentation brought to you by your friendly neighborhood *copyright*
+All the documentation is stored in a wiki. It's how it do.
