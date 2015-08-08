@@ -1,7 +1,5 @@
 1. [About IMP](https://github.com/johnschroeder/team-c-front-end/wiki/About-imp/)
     * [What it does](https://github.com/johnschroeder/team-c-front-end/wiki/What-it-Does)
-    * [How it works](https://github.com/johnschroeder/team-c-front-end/wiki/How-It-Works)
-    * Other... Information that a client might want
 2. [Learning Imp](https://github.com/johnschroeder/team-c-front-end/wiki/Learning-IMP)
     * [Entering a Job](https://github.com/johnschroeder/team-c-front-end/wiki/Entering-A-Job)
     * [Viewing Current Inventory](https://github.com/johnschroeder/team-c-front-end/wiki/Viewing-Current-Inventory)
