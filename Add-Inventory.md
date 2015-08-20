@@ -14,7 +14,7 @@ Once you have package types for a product, you can select them from the drop dow
 Entering a number to the right of the drop down will let you multiply. 
 
 An Example: 
-1) Add a package size "dozen" size 12. 
-2) Add a package size "ten" size 10. Now you may select the 'dozen' size and enter a 3 (for a total of 36). 
-3) Clicking "Add another package size" will allow you to select 'ten' on a new row, and you can enter 4 10's for a total of 40. In all you will have added 76 units to the product's inventory.
-4) Select a "Location" (you may manually enter a new location also) for the product and click "Add to inventory" congratulations! You've added your first inventory!
+* Add a package size "dozen" size 12. 
+* Add a package size "ten" size 10. Now you may select the 'dozen' size and enter a 3 (for a total of 36). 
+* Clicking "Add another package size" will allow you to select 'ten' on a new row, and you can enter 4 10's for a total of 40. In all you will have added 76 units to the product's inventory.
+* Select a "Location" (you may manually enter a new location also) for the product and click "Add to inventory" congratulations! You've added your first inventory!
