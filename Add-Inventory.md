@@ -5,6 +5,9 @@ You can get to this page via the [Product Details](https://github.com/johnschroe
 The section of Add Inventory labeled "Add New Package Type" will allow you to define a package size.
 The package size consists of a name and a quantity. The name might be something like 'one dozen', and the size would be 12. You may then begin using these package sizes in drop downs.
 
+![](https://farm1.staticflickr.com/661/20712439102_ef631a1d04_o.png)
+[Full Size Image](https://farm1.staticflickr.com/661/20712439102_ef631a1d04_o.png)
+
 ## Adding Inventory
 Once you have package types for a product, you can select them from the drop downs at the top of the page.
 "Add Another package size" will allow you to add inventory in multiple additional sizes.
