@@ -12,4 +12,4 @@ You may ignore logs if you desire. Any logs you no longer wish to see, you may s
 
 ### Screenshot Example
 
-![](https://farm6.staticflickr.com/5753/20533791519_e9ae4d5141_b.jpg)
+![](https://farm6.staticflickr.com/5804/20694748106_d88c7e692c_b.jpg)
