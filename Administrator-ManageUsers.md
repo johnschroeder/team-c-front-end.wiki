@@ -18,4 +18,6 @@ Press "save changes" to save.
 
 If you press the "delete" button the user will be deactivated.
 
+![](https://farm1.staticflickr.com/572/20532479070_24e39eee16_b.jpg)
+
 
