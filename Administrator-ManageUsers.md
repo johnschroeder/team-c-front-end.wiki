@@ -6,7 +6,7 @@ Clicking on administrator will show the Manage Users and Admin Logs tabs. Click 
 
 A list of all users is displayed. You can sort by the user's First name, Last name, or Username.
 
-![](https://farm6.staticflickr.com/5738/20720476945_e52e605c7d_b.jpg)
+![If you need a larger image size, you can right click and open image in new tab](https://farm6.staticflickr.com/5738/20720476945_e52e605c7d_b.jpg)
 ## Editing Users
 
 Once on the manage user page, you may click "edit" and change the following 
@@ -18,6 +18,6 @@ Press "save changes" to save.
 
 If you press the "delete" button the user will be deactivated.
 
-![](https://farm1.staticflickr.com/572/20532479070_24e39eee16_b.jpg)
+![If you need a larger image size, you can right click and open image in new tab](https://farm1.staticflickr.com/572/20532479070_24e39eee16_b.jpg)
 
 
