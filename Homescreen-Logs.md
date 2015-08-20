@@ -10,3 +10,6 @@ You may filter logs by their type, selecting only to view particular types of lo
 ### Ignore Logs
 You may ignore logs if you desire. Any logs you no longer wish to see, you may select the checkbox next to the log, and click the "Ignore Selected Logs" button. Any logs you ignore will no longer by viewable on your homescreen. They will appear on other users homescreens, and in the admin logs view.
 
+### Screenshot Example
+
+![](https://flic.kr/p/xhv3Qg)
