@@ -14,7 +14,7 @@ The delete product button allow you to delete the given product. WARNING: Curren
 The "Show QR Code" button will take you to a separate page. This page contains two ways of directly linking to the product's page you were just on. A URL for direct linking, and a QR code which when scanned the mobile browser will open the item's page.
 
 ![An example QR code](https://farm1.staticflickr.com/653/20532478730_a45f699abb_z.jpg)
-[Full Size Image - It's just an example](https://farm1.staticflickr.com/653/20532478730_a45f699abb_z.jpg)
+[Full Size Image-It's just an example](https://farm1.staticflickr.com/653/20532478730_a45f699abb_z.jpg)
 ## View a table of the recent runs
 A nicely formatted table at the bottom of the product details page, shows the recent runs for the product.
 
