@@ -7,3 +7,6 @@ You can add a product by filling in the product's name, description, then associ
 
 If you would like to be redirected [Add Inventory](https://github.com/johnschroeder/team-c-front-end/wiki/Add-Inventory) page for the newly created product then mark the "Create a new run of this item when finished" checkbox before pressing create.
 
+
+![](https://farm1.staticflickr.com/713/20720476785_04a1ec51a3_b.jpg)
+[Full Size Image](https://farm1.staticflickr.com/713/20720476785_04a1ec51a3_b.jpg)
