@@ -1,1 +1,1 @@
-You know nothing, Jon Snow.
+For building and deployment you may want to read ["Automatically Deploy from GitHub Using AWS CodeDeploy"](https://blogs.aws.amazon.com/application-management/post/Tx33XKAKURCCW83/Automatically-Deploy-from-GitHub-Using-AWS-CodeDeploy)
